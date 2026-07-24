@@ -1,0 +1,6 @@
+{
+  "name": "Mérlegképes Könyvelő és Adótanácsadó",
+  "description": "Szakmai könyvelési segédlet, magyar bér- és áfakalkulátorok, adózási optimalizáló és AI asszisztens.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
