@@ -12,6 +12,11 @@ Legyen egy olyan " Mérelegképes Könyvelő és Adótanácsadó " AI app:
 
 🔹 figyelemmel kísérheti a kritikus NAV adóbevallási és befizetési határidőket, adókedvezményeket ( SZJA, ÁFA-bevallás, TAO/KIVA, HIPA, KATA ) a költségek optimalizálása érdekében, ezáltal pénzt és időt spórolhat meg vállalkozásának.
 
+AI App: https://m-rlegk-pes-k-nyvel-s-ad-tan-csad-245143460856.europe-west2.run.app/
+
 Blog: https://appwebaruhazoptimalizalas.blog.hu/2026/07/05/uzleti-problemak-megoldasa-ai-eszkozokkel
 
 Aikihívás: https://aikihivas.hu/szavazas
+
+<img width="1829" height="700" alt="image" src="https://github.com/user-attachments/assets/abddc02b-9389-4529-b310-e3f312222ee0" />
+
