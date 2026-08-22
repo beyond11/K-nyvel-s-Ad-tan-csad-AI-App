@@ -16,7 +16,7 @@ AI App: https://m-rlegk-pes-k-nyvel-s-ad-tan-csad-245143460856.europe-west2.run.
 
 Blog: https://appwebaruhazoptimalizalas.blog.hu/2026/07/05/uzleti-problemak-megoldasa-ai-eszkozokkel
 
-Aikihívás: https://aikihivas.hu/szavazas
+Referencia Aikihívás: https://aikihivas.hu/szavazas
 
 <img width="1829" height="700" alt="image" src="https://github.com/user-attachments/assets/abddc02b-9389-4529-b310-e3f312222ee0" />
 
